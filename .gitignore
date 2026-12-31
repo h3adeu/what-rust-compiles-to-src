@@ -1,0 +1,10 @@
+target/
+*.img
+*.elf
+*.o
+*.a
+.DS_Store
+__pycache__/
+rustc-ice-*.txt
+# 本の手順で作るもの
+/sample/

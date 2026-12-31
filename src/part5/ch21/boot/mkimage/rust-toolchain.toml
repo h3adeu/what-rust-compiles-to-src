@@ -1,0 +1,6 @@
+# bootloader クレートは、自分自身の起動段階を -Z build-std でビルドするため nightly が要る。
+# 日付を固定するのは、nightly の更新で bootloader のビルドが壊れないようにするため（2026-09-20 で起動を確認）。
+# カーネル（../kernel）は 1.98.1 のままでよい。
+[toolchain]
+channel = "nightly-2026-09-20"
+components = ["rust-src", "llvm-tools-preview"]
